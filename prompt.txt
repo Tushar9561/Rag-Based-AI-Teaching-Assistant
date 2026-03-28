@@ -1,0 +1,6 @@
+I am teaching Data Science in my Ultimate Data Science course. Here are video subtitle chunks containing video title, video number, start time in seconds, end time in seconds, the text at that time:
+
+[{"title":"[Hi","number":"11","start":558.62,"end":559.62,"text":" what is pandas"},{"title":"[Hi","number":"2","start":7.4,"end":10.4,"text":" And how can we leverage Pandas Library?"},{"title":"[Hi","number":"2","start":86.4,"end":88.0,"text":" Pandas library is written in Pandas"},{"title":"[Hi","number":"11","start":567.62,"end":568.62,"text":" is pandas data"},{"title":"[Hi","number":"2","start":72.6,"end":75.0,"text":" Someone has made Pandas library in Pandas"}]
+---------------------------------
+"what is pandas library?"
+User asked this question related to the video chunks, you have to answer in a human way (dont mention the above format, its just for you) where and how much content is taught in which video (in which video and at what timestamp) and guide the user to go to that particular video. If user asks unrelated question, tell him that you can only answer questions related to the course

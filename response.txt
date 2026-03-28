@@ -1,0 +1,15 @@
+Okay, let's break down the information about the pandas library based on the course videos you've provided.
+
+The question "what is pandas library?" is directly related to the course content.
+
+Here's what the course teaches about pandas:
+
+1.  **Introduction to Pandas (Video 11):**
+    *   The videos explicitly mention the question "what is pandas" (starting at 558.62s) and also ask "is pandas data" (starting at 567.62s). This indicates that Video 11 introduces the concept of pandas and likely explains that it is a data manipulation library.
+    *   **Where to Watch:** Go to **Video 11**, starting around **558 seconds** (0:53 mark). This video will explain what pandas is.
+
+2.  **Leveraging Pandas (Video 2):**
+    *   The course also directly addresses how to use pandas by asking "And how can we leverage Pandas Library?" (starting at 7.4s). This suggests Video 2 covers the practical applications and benefits of using the pandas library.
+    *   **Where to Watch:** Go to **Video 2**, starting around **7 seconds** (0:07 mark). This video will explain how to leverage pandas.
+
+**In summary:** The definition and introduction to pandas are covered in **Video 11**, while the question of how to use it is addressed in **Video 2**. You should start with Video 11 to understand what pandas is, and then move to Video 2 to learn how to leverage it.
